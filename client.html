@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Client</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/fav_icon.jpg" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet"> 
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+    <div class="container-fluid p-0" style="background-color: var(--primary);">
+        <div class="row gx-0 d-none d-lg-flex">
+            <div class="col-lg-7 px-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center me-4">
+                    <small class="fa fa-envelope text-primary me-2"></small>
+                    <small style="color:var(--light);">megaelevator12@gmail.com</small>
+                </div>
+                <!--
+                <div class="h-100 d-inline-flex align-items-center">
+                    <small class="far fa-clock text-primary me-2"></small>
+                    <small style="color:var(--light);">Mon - Fri : 09.00 AM - 09.00 PM</small>
+                </div>
+                -->
+            </div>
+            <div class="col-lg-5 px-5 text-end">
+                <div class="h-100 d-inline-flex align-items-center me-4">
+                    <small class="fa fa-phone-alt text-primary me-2"></small>
+                    <small style="color:var(--light);">+91 906-295-5748 / +91 983-159-8179</small>
+                </div>
+                <div class="h-100 d-inline-flex align-items-center mx-n2">
+                    <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href=""><i class="fab fa-facebook-f" style="color: var(--light);"></i></a>
+                    <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href=""><i class="fab fa-twitter" style="color: var(--light);"></i></a>
+                    <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href=""><i class="fab fa-linkedin-in" style="color: var(--light);"></i></a>
+                    <a class="btn btn-square btn-link rounded-0" href=""><i class="fab fa-instagram" style="color: var(--light);"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0">
+        <a href="index.html" class="navbar-brand d-flex align-items-center  px-4 px-lg-5">
+            <img src="img/logo.png" id="nav_logo" alt="">
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-5 p-lg-0" style="margin-right: 25px;">
+                <a href="index.html" class="nav-item nav-link"><b> Home</b></a>
+                <a href="service.html" class="nav-item nav-link"><b>Service</b></a>
+                <a href="client.html" class="nav-item nav-link active"><b>Client</b></a>
+                <a href="gallery.html" class="nav-item nav-link"><b>Gallery</b></a>
+                <!--
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <div class="dropdown-menu bg-light m-0">
+                        <a href="feature.html" class="dropdown-item">Feature</a>
+                        <a href="quote.html" class="dropdown-item">Free Quote</a>
+                        <a href="team.html" class="dropdown-item">Our Team</a>
+                        <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                        <a href="404.html" class="dropdown-item">404 Page</a>
+                    </div>
+                </div>
+                -->
+                <a href="contact.html" class="nav-item nav-link "><b> Contact</b></a>
+            </div>
+            <!--
+            <a href="" class="btn btn-primary rounded-0 py-4 px-lg-5 d-none d-lg-block">Get A Quote<i class="fa fa-arrow-right ms-3"></i></a>
+            -->
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+
+    <!-- Page Header Start -->
+    <div class="container-fluid about-page-header py-5 mb-5">
+        <div class="container py-5">
+            <h1 class="display-3 text-white mb-3 animated slideInDown">Client</h1>
+            <nav aria-label="breadcrumb animated slideInDown">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a class="text-white" href="index.html">Home</a></li>
+                    <li class="breadcrumb-item text-white active" aria-current="page">Client</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <div class="container-xxl pt-2">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="text-align: center;">
+                <h1 class="mb-4">Our Clients</h1>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- About Start -->
+    
+    <div class="container-fluid bg-light overflow-hidden px-lg-0">
+        <div class="container about px-lg-0">
+            <div class="row g-0 mx-lg-0">
+
+                <div class="col-lg-6 about-text py-5 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="p-lg-5 pe-lg-0">
+                        <!-- <h6 class="text-primary">About Us</h6> -->
+                        <h3 class="mb-4">Some of Our Important Govt. Site</h3>
+                        
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">SSKM Hospital Different Block Lifts – 14 Nos.</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">NRS Hospital Different Block Lifts – 16 Nos.</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Kolkata Medical College Hospital Different Block Lifts – 18 Nos.</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Kolkata National Medical College Hospital Different Block Lifts – 8 Nos.</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">M R Bangur Hospital – 2 Nos. Lifts</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Vidyasagar State General Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Sambhunath Pandit Hospital Emergency Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">P. G. Polyclinic Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Kolkata Police Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Baranagar State General Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Balaram Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Abinash Dutta Maternity Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">J. B. Roy Ayurvadic Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Bhavani Bhawan Different Building Lifts – 24 Nos.</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Hazra Chittaranjan Hospital – 2 Nos. Lifts</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Amharst Street PS Housing Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Kolkata Police Law Institute at Body Guard Lines</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Mahajati Sadan Annex Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Intelligence Branch IPS Quarter Lift (IB)</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">State Archive – 2 Nos. Lifts</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">W. B. Vocational Training Institute Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Beleaghata Commercial Tax Annex-II Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Bidhannagar State General Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Sagar Dutta State General Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Lady Dufrin Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Minto Park Housing – 2 Nos. Lifts</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Uluberia State General Hospital – 4 Nos. Lifts</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Rajya Charukala Bhaban Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Paschim Banga Nitya Academy Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Paschim Banga Bangla Academy Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Imambara Sadar Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Bikash Bhaban (G+10) – 2 Nos. Lifts</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Circuit Bench High Court, Jalpaiguri – 1 No. Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Proshashan Bhaban, Suri – 2 Nos. Lifts</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Bardhaman Purta Bhaban – 4 Nos. Lifts</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Rampurhat Sadar Hospital Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Paribesh Bhaban, Salt Lake Lift</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Sanskrit College – 1 No. Lift</p>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                
+                <div class="col-lg-6 about-text py-5 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="p-lg-5 pe-lg-0">
+                        <!-- <h6 class="text-primary">About Us</h6> -->
+                        <h3 class="mb-4">Some of Our Important Private Site</h3>
+                        
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">H/N. 24, Raja Ram Chand Ghai Road, P.S. Kharda, Dist- 24 PRGS (N)</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">71, Sen Bagan, Agarpara, Kolkata – 700109</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">33, Barasat Road, Sodepur, Kolkata – 700110</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">165/72, I. C. Road, Kharda, Kolkata – 700118</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">414, Nandankanan, Kharda, Kolkata – 700118</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">18/9, I. C. Road, Kharda, Kolkata – 700118</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">41, H. B. Town Road No- 2, Sodepur, Kolkata – 700110</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">43, H. B. Town Road No- 2, Sodepur, Kolkata – 700110</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">1/234/6/A, Kalyan Nagar, Kharda, Kolkata – 700112</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">136, South Pansila, Sodepur, Kolkata – 700110</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">158, Tanawar Colony, Dum Dum, Kolkata – 700074</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">RGM-4/212, Salua, Rajarhat, 24 PRGS (N)</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">RGM-8/77, Salua, Rajarhat, 24 PRGS (N)</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">62, Subhasnagar, Baranagar, Kolkata – 700090</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">61 (43), Sarat Bose Road, Birati, Kolkata – 700081</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">24, Rajaram Chand Ghat Road, Supari Bagan, Kolkata – 700114</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">46, Feeder Road, Shyamnagar, 24 PRGS (N)</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Arune Co-Operative Housing, Newtown, Rajarhat, Kolkata – 700156</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">IB-32, Sector – III, Salt Lake City, Kolkata – 700106</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">195 B, Shyamnagar Road, Kolkata – 700055</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">MZ- Ghuchuria, Madhyamgram, 24 PRGS (N)</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">Tapoban Co-Operative Housing Society Ltd, K-218, B.P. Township, Kolkata – 700094</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">H/N. 127/2, Ghosh Para, PS. Airport, 24 PRGS (N)</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">61, Guru Nanak Lane, Andul Road, Howrah – 711103</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">34, Mahajati Nagar, Agarpara, Kolkata – 700109</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">48, Nalin Deb Biswas Road, Sukchar, Kolkata – 700115</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">223A, Tiljala Road, Kolkata – 700046</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">15, Santra Para, Rahara, Khardah, Kolkata – 700118</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-check-circle me-3" style="color: var(--primary); font-size: 18px;"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="text-dark">10/2, Uttarayan, Madhyamgram, Kolkata – 700130</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+
+
+ 
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-body footer pt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <img src="img/logo.png" alt="" width="100%">
+                    <p class="pt-2">MSA is one of the best-organized team of the elevator professional and engineers. We provide products and services for Elevator / Lifts at economical and affordable price range. </p>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white mb-4">Useful Links</h5>
+                    <a class="btn btn-link" href="index.html">Home</a>
+                    <a class="btn btn-link" href="service.html">Services</a>
+                    <a class="btn btn-link" href="client.html">Client</a>
+                    <a class="btn btn-link" href="gallery.html">Gallery</a>
+                    <a class="btn btn-link" href="contact.html">Contact</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Projects Gallery</h5>
+                    <div class="row g-2">
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/img-600x400-1.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/img-600x400-2.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/img-600x400-3.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/img-600x400-4.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/img-600x400-5.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid rounded" src="img/img-600x400-6.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-white mb-4">Contact</h5>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-map-marker-alt me-3"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="mb-2">39, P.K ROYCHOWDHURY LANE, SHIBPUR, HOWRAH-711103 </p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-phone-alt me-3"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="mb-2"><b> Phone:</b> +91 9830198581 / 7278331578</p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-1">
+                                <i class="fa fa-envelope me-3"></i>
+                            </div>
+                            <div class="col-11">
+                                <p class="mb-2"><b> Email:</b> mukherjeeserviceagency1@yahoo.com</p>
+                            </div>
+                        </div>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-square btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright">
+                <div class="row" >
+                    <div class="col-md-12 text-center mb-1 ">
+                        &copy; <a href="#">2025 Mukherjee Service Agency</a>, All Right Reserved.  Developed By <a href="https://skcinfotech.in">SKC INFOTECH</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-lg-square rounded-circle back-to-top" style="background-color: var(--primary);"><i class="bi bi-arrow-up"></i></a>
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
